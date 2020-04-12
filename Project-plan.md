@@ -73,30 +73,12 @@ This makes it more reasonable to start the project by the DNA analyses, which wi
 
 # Data organization
 
-This repository follows the schema below:
+This repository (GA_project) follows the schema below:
 
-GA_project/
-|
-|-----data
-|       |
-|       |-----metadata
-|       |         |-----info.csv
-|       |
-|       |-----DNA
-|       |      |-----DNA_raw_data
-|       |      |-----DNA_reference
-|       |
-|       |-----RNA
-|              |-----RNA_raw_data
-|              |-----RNA_trimmed
-|
-|-----code
-|       |-----01_batch_canu.sh
-|
-|-----analyses
-        |-----01_assembly
+* **DATA**. Contains three folders: metadata, DNA and RNA. The metadata folder contains a .CSV file with all the metadata information. The DNA folder contains two sub-folders, DNA_raw_data and DNA_reference. Inside each of them, soft links to the data from the project folder can be found. The RNA folder also contains two sub-folders, RNA_raw_data and RNA-trimmed, with soft links inside of them as well.
+* **CODE**. All scripts for batch jobs will be found in this folder, following the structure XX_batch_program.sh.
+* **ANALYSES**. This folder contains sub-folders for each 'big step' of the data analyses. Inside them, the different output files from the executed programs can be found.
 
-
-(For the sake of clarity, the data files have not been included in this schema. However, each folder contains soft links to the respective project folder, as stated in the _Student Manual_).
+A visual schema can be found in the **data_structure.txt** file.
 
 This part of the project still remains somewhat unclear, since I have not familiarised myself yet with the different software that will be used. Therefore, in case it is needed for organization purposes (e.g., a particular program outputs a big amount of files), additional folders with the name of the particular software used will be created inside of 'analyses'.
