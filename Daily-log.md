@@ -6,7 +6,7 @@ For this reason, I had to reconsider many aspects of my project and almost start
 1. Deleted previous folders from UPPMAX (using "rm -r" or "rmdir", according to what was needed).
 2. Created copy of repository in UPPMAX.
 3. Created data_structure document and wrote a representative diagram of my organization in it.
-4. Created a data folder and subsequent sub-folders. Added folder with metadata file (downloaded according to instructions from Student Manual and after examining it).
+4. Created a data folder and subsequent sub-folders. Added folder with metadata file (downloaded according to instructions from the _Student Manual_ and after examining it).
 5. Created code folder and 01_assembly as a sub-folder. Wrote script for batch job in Canu (for the genome assembly). Several updates with new attempts to run the program.
 
 To do for next session:
@@ -25,7 +25,9 @@ Apparently, the main issues were that the path to the files/directory was writte
 
 3. Documented myself about how FASTQ and Trimmomatic work. Reading tutorials and help pages in detail will avoid myself losing lots of time and committing avoidable mistakes, as it happened when running Canu yesterday.
 
+4. Ran FASTQC on the terminal. I also added a new file, called commands.txt, to my code folder. In said file, I will include all commands that are not run as batch jobs and that are not already included in the _Student Manual_.
+
 To-dos for next session:
-* Run FASTQ and Trimmomatic.
+* Run Trimmomatic.
 * Check out Canu output.
 * Read on Quast and MUMmerplot. If possible, run them as well.
