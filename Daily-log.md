@@ -27,6 +27,8 @@ Apparently, the main issues were that the path to the files/directory was writte
 
 4. Ran FASTQC on the terminal. I also added a new file, called commands.txt, to my code folder. In said file, I will include all commands that are not run as batch jobs and that are not already included in the _Student Manual_.
 
+5. While executing the former step, the pipe broke. Therefore, I chose instead that it would be a safer route to run FASTQC as a batch job. A new script file was created and commands.txt was modified accordingly.
+
 To-dos for next session:
 * Run Trimmomatic.
 * Check out Canu output.
