@@ -68,16 +68,35 @@ Analyses checkpoints have been extracted from the _Student Manual_:
 * Genome assembly and annotation: **17/4**
 * Comparative genomics: **29/4**
 * RNA mapping: **8/5**
+
 This makes it more reasonable to start the project by the DNA analyses, which will be indicated in the _Daily log_ page.
 
 # Data organization
-Two different folders will be created, one for DNA analyses and another one for RNA analyses. Inside the corresponding folder, additional folders will be found for each 'step':
-* Reads quality control (RNA)
-* Reads preprocessing (RNA)
-* DNA assembly (DNA)
-* Assembly evaluation (DNA)
-* Annotation (DNA)
-* Alignment (DNA)
-* Differential expresion
 
-This part of the project still remains somewhat unclear, since I have not familiarised myself yet with the different software that will be used. Therefore, in case it is needed for organization purposes (e.g., a particular program outputs a big amount of files), additional folders with the name of the particular software used will be created.
+This repository follows the schema below:
+
+GA_project/
+|
+|-----data
+|       |
+|       |-----metadata
+|       |         |-----info.csv
+|       |
+|       |-----DNA
+|       |      |-----DNA_raw_data
+|       |      |-----DNA_reference
+|       |
+|       |-----RNA
+|              |-----RNA_raw_data
+|              |-----RNA_trimmed
+|
+|-----code
+|       |-----01_batch_canu.sh
+|
+|-----analyses
+        |-----01_assembly
+
+
+(For the sake of clarity, the data files have not been included in this schema. However, each folder contains soft links to the respective project folder, as stated in the _Student Manual_).
+
+This part of the project still remains somewhat unclear, since I have not familiarised myself yet with the different software that will be used. Therefore, in case it is needed for organization purposes (e.g., a particular program outputs a big amount of files), additional folders with the name of the particular software used will be created inside of 'analyses'.
