@@ -5,3 +5,5 @@ More information can be found in the _Project plan_ page.
 # Current state of the project
 
 * Creation of project plan and daily log
+* Genome assembly (with Canu, still not evaluated)
+* Quality control of RNA reads (with FastQC)
