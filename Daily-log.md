@@ -33,3 +33,35 @@ To-dos for next session:
 * Run Trimmomatic.
 * Check out Canu output.
 * Read on Quast and MUMmerplot. If possible, run them as well.
+
+# 15/04/2020
+
+During this scheduled lab session:
+
+1. Revised Canu output. Everything seemed to be correct, I obtained 4 different contigs from my assembly. This number seemed to be within the expected range, according to one of the TAs. I explored the different files.
+2. Created slurm folder for reports. It has been added to the code folder.
+3. Read the tutorial on Quast and ran it from the terminal. Output files were stored in a new folder, called 02_quast, inside 01_assembly. Rearranged the 01_assembly so that it now contains a new 01_canu folder, inside of which are the output files produced by Canu. The code used was saved in the commands.txt file.
+4. Tried to upload the files produced by Canu and Quast, but made a mistake while comitting. I spent a lot of time trying to unstage files and un-do commits, quite unsuccessfully. I was unable to upload any new files to GitHub.
+
+To-dos for next session:
+
+* Fix issue with repository.
+* Update data structure file.
+* Run MUMmerplot to analyse Quast's output.
+* Read on Prokka and eggNOGmapper for the annotation step. If possible, run them as well.
+
+# 16/04/2020
+
+During this session:
+
+1. I tried to fix the problem with the repository by executing a hard reset without fully understanding the concept. This lead to a lot of files being lost. Just for the sake of safety and being able to meet deadlines, I submitted a new batch job for a Canu assembly and created a new folder, called 01_canu_2, while I tried to recover my old files.
+
+2. I read a lot on Git commands, how to properly reset and how to recover old versions of the repository. I was able to recover the data from my analyses folder using [this guide](http://www.programblings.com/2008/06/07/the-illustrated-guide-to-recovering-lost-commits-with-git/) and [also this guide](https://devconnected.com/how-to-undo-last-git-commit/). Even if it meant spending some time, it ended up meaning I wouldn't have to wait for a Canu assembly to run so late into the course. I sucessfully updated the repository and pushed my commits without any further issues.
+
+3. 
+
+To-dos for next session:
+
+* Update data structure file.
+* Run MUMmerplot to analyse Quast's output.
+* Read on Prokka and eggNOGmapper for the annotation step. If possible, run them as well.
