@@ -76,5 +76,5 @@ Before the scheduled session with the TAs:
 
 To-dos for next session:
 
-*Solve questions about assembly and annotation.
-*Re-evaluate how to continue working on the project and consider next steps.
+* Solve questions about assembly and annotation.
+* Re-evaluate how to continue working on the project and consider next steps.
