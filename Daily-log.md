@@ -47,7 +47,7 @@ To-dos for next session:
 
 * Fix issue with repository.
 * Update data structure file.
-* Run MUMmerplot to analyse Quast's output.
+* Run MUMmerplot.
 * Read on Prokka and eggNOGmapper for the annotation step. If possible, run them as well.
 
 # 16/04/2020
@@ -58,10 +58,23 @@ During this session:
 
 2. I read a lot on Git commands, how to properly reset and how to recover old versions of the repository. I was able to recover the data from my analyses folder using [this guide](http://www.programblings.com/2008/06/07/the-illustrated-guide-to-recovering-lost-commits-with-git/) and [also this guide](https://devconnected.com/how-to-undo-last-git-commit/). Even if it meant spending some time, it ended up meaning I wouldn't have to wait for a Canu assembly to run so late into the course. I sucessfully updated the repository and pushed my commits without any further issues.
 
-3. 
+3. I wanted to run MUMmerplot to compare that output to what I obtained with Quast. However, I realised that I did not fully understand Quast's report or how to proceed. From my report, I could gather that I had one contig out of four that was very long, 2563357 bps long, while the reference genome is 2610531 bps. The total length assembled is 2636043 bps. This seems to indicate that there are some contigs covering the same region of the genome. Also, I get one hit from one misassembly. According to the files from the contigs_report folder, it seems to be due to one very significant rellocation. I should probably be able to edit my assembly somehow and get rid of not-useful contigs, but it is something I am struggling with. 
 
 To-dos for next session:
 
 * Update data structure file.
-* Run MUMmerplot to analyse Quast's output.
+* Ask TA about Quast output and MUMmerplot.
+* Run MUMmerplot.
 * Read on Prokka and eggNOGmapper for the annotation step. If possible, run them as well.
+
+# 17/04/2020
+
+Before the scheduled session with the TAs:
+
+1. I moved the Slurm report from the new assembly to my Slurm folder. I also finally updated the data structure file. 
+2. After reading the Prokka documentation, I started to work on the batch job. However, I had some doubts regarding the --proteins option. Considering this in additing to my questions about the Quast output, I decided it would be best to wait until the session with the TA before continuing to work on the project.
+
+To-dos for next session:
+
+*Solve questions about assembly and annotation.
+*Re-evaluate how to continue working on the project and consider next steps.
