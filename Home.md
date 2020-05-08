@@ -8,4 +8,6 @@ More information can be found in the _Project plan_ page.
 * Genome assembly (with Canu)
 * Quality control of RNA reads (with FastQC)
 * Evaluation of genome assembly (with Quast)
-* Genome annotation (with Prokka) [IN PROGRESS]
+* Genome annotation (with Prokka)
+* Comparison of genome annotation with eggNOG-mapper [IN PROGRESS]
+* Synteny study with _L. ferrooxidans_ and _L. rubarum_ [IN PROGRESS]
