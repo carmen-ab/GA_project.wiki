@@ -157,3 +157,11 @@ During today's session:
 To do:
 * Run Trimmomatic and FastQC.
 * Update GitHub with everything required before deadline.
+
+# 24/05/2020 - 26/05/2020
+
+During last days before deadline:
+1. Trying to run FastQC to generate only one file was still not working. Therefore, instead I decided to use MultiQC, a tool which would allow me to see all of the information I had already generated in one folder, but arranged together in an easy-to-visualize way. It would have been good to know about this tool beforehand.
+2. I managed to run Trimmomatic succesfully. Since I had performed my analyses with the trimmed reads from the authors, I decided it was most reasonable to perform this step in only one of the files, as a proof-of-concept. In order to do so, I used the Trimmomatic manual and details from the paper, such as the adapter used.
+3. In addition, I ran eggNOGmapper to have more insight into the annotation of my genome, and also to facilitate differential analyses steps in RStudio. This had some trial and error, since I accidentally chose the wrong files from Prokka a couple of times.
+4. Prepared all figures to upload and polished answers to different questions. I made sure all relevant files were uploaded to GitHub and information was properly updated.
