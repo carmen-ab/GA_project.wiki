@@ -53,5 +53,16 @@ Canu is one of those assemblers. Its read-correction step consists on a quality 
 * **How different do different assemblers perform for the same data?**
 Only Canu was used for assembly in my analysis. According to the paper, authors used HGAP3 at their sequencing facility, and afterwards they used Gepard to inspect dot plots and Circlator to circularize it. Since I have not performed those steps, I cannot really make an informed comparison.
 
-Can you see any other letter apart from AGTC in your assembly? If so, what are those?
+* **Can you see any other letter apart from AGTC in your assembly? If so, what are those?**
 There are no other letters apart from AGTC in my assembly. For example, a possibility would have been N (any nucleotide) or W (indicating A or T, ‘weak’ nucleotides because of their two hydrogen bonds).
+
+# Assembly evaluation
+
+* **What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)**
+NX measurements are quality parameters that give you the length of the shortest contig needed to cover X% of the genome. They are frequently used to evaluate assembly quality (especially N50) since high values would indicate that there is a long average length of contigs. However, what is considered a ‘high’ value depends of the particular case that is under study. Therefore, this parameter should not be used to compare different assemblies (of different genomes) in many cases. Assessing assembly quality can be tricky, and therefore, it is most useful to take into account different parameters and use reference literature of similar organisms.
+
+* **How does your assembly compare with the reference assembly? What can have caused the differences?**
+While reading Quast’s report, it was brought to my attention that my assembly contained one misassembly of a very large size (2563357 bp), which was the same as the size of the largest contig. However, other parameters seem to be fine, so it was unlikely that any big mistakes were committed during the assembly. While this can seem confusing at first, it is most likely a consequence of this genome being circular.
+
+* **Why do you think your assembly is better/worse than the public one?**
+I do not think that there are extremely significant differences between my assembly and the public one. Most of Quast’s plots show a good overlap between this assembly and the reference. The output from nucmer does not show any big issues either. However, it is true that this assembly could have been improved if I had more expertise.
