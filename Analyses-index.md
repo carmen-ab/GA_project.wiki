@@ -1,0 +1,2 @@
+[1. Genome assembly](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#1-genome-assembly)
+* [1.2. Assembly evaluation](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#12-assembly-evaluation)
