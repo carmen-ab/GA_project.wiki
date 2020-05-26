@@ -17,11 +17,13 @@ It is difficult to determine what caused the poor quality of the DNA data, it co
 * **How many reads have been discarded after trimming?**
 Since we counted with the reads trimmed by the original authors, I decided to only perform the trimming analysis as a demonstration to how that step would be performed. Therefore, only one sample was analysed (ERR2036629). Most of the reads were kept after trimming, only ~12% was discarded. This information was obtained from the Slurm output file, a segment of which is copypasted below.
 Input Read Pairs: 24278349 Both Surviving: 21473147 (88.45%) Forward Only Surviving: 2662184 (10.97%) Reverse Only Surviving: 91266 (0.38%) Dropped: 51752 (0.21%) 
+
 * **How can this affect your future analyses and results?**
 Since not too many reads were removed, trimming poor quality reads should improve the reliability of this analysis. Mapping of the reads and expression analyses should improve as a consequence of trimming.
 How is the quality of your data after trimming?
 In most of the samples, trimming actually does not affect our results that much, since quality seems to be high enough. However, there are some of them with very poor quality. When trimming, all of these poor quality reads had good enough quality, according to FastQC’s reports.
 (This question was answered using trimmed reads from authors, since I only trimmed one sample myself).
+
 * **What do the LEADING, TRAILING and SLIDINGWINDOW options do?**
 The LEADING option compares the start of a read with a user-defined minimum quality score. If it is below the threshold, a number of bases (set by user) will be removed. TRAILING does the same at the end of the read. SLIDINGWINDOW, as its name suggests, passes a dynamic panel of a particular length through the read, and trims whatever is below the quality requirements.
 
