@@ -53,3 +53,8 @@ Prokka's output consists of many different files, all of them with the same pref
 
 In addition to Prokka, a website called [eggNOGmapper](http://eggnog-mapper.embl.de/) was also used to obtain a different annotation for the genome. It was used online, as indicated to be preferrable in the _Student Manual_, and provided a .tsv file in which IDs were matched to genes and their functions (if known). Sadly, I lacked the time to merge both the annotations together and do a more in-depth analyses. However, I still consider running this software as good insight into Bioinformatics work. For further analyses, Prokka's annotation and its output files were used.
 
+# 3. Synteny/homology comparison
+
+## 3.1. BLAST
+
+This 
