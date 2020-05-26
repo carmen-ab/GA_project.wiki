@@ -1,4 +1,4 @@
-# [1. Genome assembly](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#1-genome-assembly)
+# 1. Genome assembly
 
 The first step of this project was to sucessfully run a genome assembly with Canu, since it was needed to continue with other steps. In order to do so, the following code was executed as a [batch job](https://github.com/carmen-ab/GA_project/blob/master/code/01_batch_canu.sh).
 
