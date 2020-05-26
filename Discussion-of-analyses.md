@@ -57,4 +57,4 @@ In addition to Prokka, a website called [eggNOGmapper](http://eggnog-mapper.embl
 
 ## 3.1. BLAST
 
-This 
+This software was used 
