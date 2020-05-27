@@ -61,3 +61,16 @@ This software was used to perform an alignment between our assembled genome and 
 
 BLAST was run as a batch job, using the following code:
 
+`blastn -subject ~/GA_project/analyses/04_synteny/DNA_ferriphilum.fasta -query ~/GA_project/analyses/04_synteny/DNA_ferrooxidans.fasta -out blast -outfmt 6 -num_threads 2
+`
+
+This DNA_ferriphilum.fasta file was produced from prokka_.fna, but saved in the synteny folder to ease data management. DNA_ferrooxidans.fasta was downloaded from [here](https://www.ncbi.nlm.nih.gov/nuccore/AP012342). All of the flags used in the code above are quite self-explanatory, with the exception of -outfmt. This flag is used to set which format the output should be in. Since ACT requires a tabular format, that was what was chosen (option 6). Running this job produced one file called blast, which was saved in the 04_synteny folder in order to be used with the genome files for ACT.
+
+## 3.2. ACT plots
+
+ACT was used to generate the two following plots:
+
+![](https://github.com/carmen-ab/GA_project/blob/master/analyses/04_synteny/01_synteny.png)
+![](https://github.com/carmen-ab/GA_project/blob/master/analyses/04_synteny/03_synteny.png)
+
+In these images, it can be seen how there are several red and blue blocks or 'threads' connecting the genomes. Red threads indicate that a same sequence was shared between the genomes. Blue threads, in the other hand, indicate an inversed sequence. Therefore, it is clear that there has been some shuffling as these genomes evolutionally diverged from one another. However, they are still similar enough for the changes to be traced with a visualization software, even if the output is not the clearest to the eye.
