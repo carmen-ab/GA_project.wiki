@@ -13,6 +13,7 @@ Analyses discussion:
 * [6. Differential expression analysis](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#6-differential-expression-analysis)
 * [7. Conclusions](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#7-conclusions)
 
+Other links:
 * [Project plan](https://github.com/carmen-ab/GA_project/wiki/Project-plan)
 * [Daily log](https://github.com/carmen-ab/GA_project/wiki/Daily-log)
 * [Answered lab questions](https://github.com/carmen-ab/GA_project/wiki/Answered-lab-questions)
