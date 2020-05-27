@@ -57,4 +57,7 @@ In addition to Prokka, a website called [eggNOGmapper](http://eggnog-mapper.embl
 
 ## 3.1. BLAST
 
-This software was used 
+This software was used to perform an alignment between our assembled genome and the genome from _L. ferrooxidans_. Initially, it was considered to also perform this step for _L. rubarum_. However, since there were no complete assemblies available, this resulted not to be feasible in the end. The reason why BLAST was executed was in order to be able to use the Artemis Comparison Tool (ACT), a software that allows the user to visualize two different sequences and how they are related to each other. 
+
+BLAST was run as a batch job, using the following code:
+
