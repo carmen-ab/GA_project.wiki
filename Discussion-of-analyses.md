@@ -74,3 +74,26 @@ ACT was used to generate the two following plots:
 ![](https://github.com/carmen-ab/GA_project/blob/master/analyses/04_synteny/03_synteny.png)
 
 In these images, it can be seen how there are several red and blue blocks or 'threads' connecting the genomes. Red threads indicate that a same sequence was shared between the genomes. Blue threads, in the other hand, indicate an inversed sequence. Therefore, it is clear that there has been some shuffling as these genomes evolutionally diverged from one another. However, they are still similar enough for the changes to be traced with a visualization software, even if the output is not the clearest to the eye.
+
+# 4. RNA reads preprocessing
+
+## 4.1. Reads quality assesment
+
+Before mapping the RNA reads to the genome, it is of crucial importance to make sure that they meet minimum quality standards. For this purpose, a FastQC batch job was run with the following code:
+
+`fastqc -o ~/GA_project/analyses/02_trimming/fastqc -t 2 ~/GA_project/data/RNA/RNA_raw_data/* ~/GA_project/data/RNA/RNA_trimmed/*`
+
+However, it was an issue that the output produced by this contained too many files, making it close to unmanageable. For each sample, more than four different files were generated. For this reason, several unsuccessful attempts to run FastQC in a manner that would produce one single file were executed. Finally, a solution was found in using MultiQC, a tool that combines multiple FastQC files and generates an unique report. In this case, both untrimmed and trimmed files were kept together. The following plots were obtained:
+![](https://github.com/carmen-ab/GA_project/blob/master/analyses/02_trimming/01_fastqc/multiqc/fastqc_per_base_sequence_quality_plot.png)
+![](https://github.com/carmen-ab/GA_project/blob/master/analyses/02_trimming/01_fastqc/multiqc/fastqc_per_sequence_gc_content_plot.png)
+![](https://github.com/carmen-ab/GA_project/blob/master/analyses/02_trimming/01_fastqc/multiqc/fastqc_adapter_content_plot.png)
+
+## 4.2. Trimming
+
+In order to save some time and be able to perform the next steps, it was chosen to use the trimmed reads from the authors instead of attempting to generate new ones. However, it was still considered to be useful and relevant to learn how to perform this step. Therefore, according to instructions linked in the _Student Manual_, the following code was run from a batch job:
+
+`java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -threads 2 -phred33 \
+-basein ~/GA_project/data/RNA/RNA_raw_data/ERR2036629_1.fastq.gz \
+-baseout ~/GA_project/analyses/02_trimming/04_trimmomatic/29.fastq.gz \
+ILLUMINACLIP:$TRIMMOMATIC_HOME/adapters/TruSeq3-PE.fa:2:30:10 \
+LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36 \`
