@@ -165,4 +165,29 @@ After this step was run, a .txt file from each sample was generated. It containe
 
 # 6. Differential expression analysis
 
+Once the .txt files had been generated, it was possible to use the DESeq2 package in RStudio to analyse the data and perform a differential expression analysis. In order to do so, DESeq2 was downloaded locally. A more exhaustive annotation with eggNOGmapper would have been very useful in this step, since it would have been possible to substitute gene IDs, which lack any meaning, with relevant information about the genes. However, this was not the case, so a less in-depth analysis was performed instead.
+
+A count matrix was generated from all the different output files from HTSeq, and once those were obtained, they were combined with a conditions table to perform the statistical analysis. In order to do all of this, a [R script](https://github.com/carmen-ab/GA_project/tree/master/analyses/06_diffan/deseq2.R) was written following the instructions from [here](https://bioc.ism.ac.jp/packages/2.14/bioc/vignettes/DESeq2/inst/doc/beginner.pdf) and [here](https://lashlock.github.io/compbio/R_presentation.html). The count matrix, conditions matrix and results (with statistics parameters instead of counts) were saved to .csv files and can be consulted [here](https://github.com/carmen-ab/GA_project/tree/master/analyses/06_diffan).
+
+When executing `summary(res)`, the following output was printed:
+`out of 2518 with nonzero total read count
+adjusted p-value < 0.1
+LFC > 0 (up)       : 384, 15%
+LFC < 0 (down)     : 378, 15%
+outliers [1]       : 0, 0%
+low counts [2]     : 0, 0%
+(mean count < 0)
+[1] see 'cooksCutoff' argument of ?results
+[2] see 'independentFiltering' argument of ?results`
+
+There seem to be no outliers, which is a good signal of reliability. In addittion, the following plot was generated:
+
+![](https://github.com/carmen-ab/GA_project/blob/master/analyses/06_diffan/pca.png)
+
+In this PCA plot, we can see that there are clearly two different clusters of samples. One of them corresponds to the continuous samples, while the other are the bioleaching samples. They are displaced in an axis (PC1) that explains 87% of the variance in our data. In the other hand, it is true that there is some inter-samples variation, but it is not near as significant. There is mostly a displacement across the PC2 axis, which corresponds to 9% of the variation. Therefore, it can be stated that there is a significant difference between the two treatments, as was expected. These results are coherent with those produced in the original paper.
+
 # 7. Conclusions
+
+If there is something to highlight after this project has concluded, is the importance and necessity of high quality data. Even if the data from this study was not tremendously bad, it still had an impact in the analyses performed afterwards. To mention a particular example, there were many RNA reads that could not be assigned to any genomic feature due to poor quality. In spite of this limitation, bioinformatic tools still allow us to extract relevant information from this data. As sequencing technologies get more and more sophisticated, so will genome analyses.
+
+Overall, this project has constituted a very formative learning experience that I am glad to have had. However, I would have wished to have more time to work on it. Now I realise that there are many interesting analyses that I wish I had performed, such as a thorough study of different annotation software and outputs or a gene expression analysis in regards to function. However, I was still able to produce the expected results.
