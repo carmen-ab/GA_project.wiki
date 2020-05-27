@@ -4,10 +4,10 @@ More information can be found in the _Project plan_ page.
 
 # Index of analysis discussion
 
-[1. Genome assembly (and evaluation)](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#1-genome-assembly)
-[2. Genome annotation](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#2-genome-annotation)
-[3. Synteny/homology comparison](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#3-syntenyhomology-comparison)
-[4. RNA reads preprocessing](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#4-rna-reads-preprocessing)
-[5. Mapping and counting](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#5-mapping-and-counting)
-[6. Differential expression analysis](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#6-differential-expression-analysis)
-[7. Conclusions](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#7-conclusions)
+* [1. Genome assembly (and evaluation)](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#1-genome-assembly)
+* [2. Genome annotation](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#2-genome-annotation)
+* [3. Synteny/homology comparison](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#3-syntenyhomology-comparison)
+* [4. RNA reads preprocessing](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#4-rna-reads-preprocessing)
+* [5. Mapping and counting](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#5-mapping-and-counting)
+* [6. Differential expression analysis](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#6-differential-expression-analysis)
+* [7. Conclusions](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#7-conclusions)
