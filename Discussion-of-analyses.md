@@ -122,3 +122,34 @@ Reverse Only Surviving: 91266 (0.38%)
 Dropped: 51752 (0.21%)`
 
 Therefore, this shows that majority of the reads had enough quality. Ideally, this would have been done for all samples and more FastQC analyses would have been performed to compare both against the raw data and the author's trimmed files. However, using Trimmomatic was still a relevant exercise.
+
+# 5. Mapping and counting
+
+## 5.1. Mapping
+
+Since trimmed RNA reads with high enough quality will be used, BWA could be used to map the reads to the annotated assembly. Before that, it was necessary to execute a preliminary step, in which a database was generated from the annotated assembly. This required a very simple command, which was executed from the command line:
+
+`bwa index -p ref_db ../03_annotation/01_prokka/prokka_.fna`
+
+Once the database was generated, reads could be mapped. It was important to consider that, when running BWA, it could sometimes produce very heavy intermediate files that would occupy too much space in UPPMAX. In order to avoid this problem, the software samtools was used to produce .bam files instead of .sam, which are their compressed form. 
+
+`bwa mem -t 2 ref_db ~/GA_project/data/RNA/RNA_trimmed/ERR2036629_P1.trim.fastq.gz ~/GA_project/data/RNA/RNA_trimmed/ERR2036629_P2.trim.fastq.gz | samtools sort -o 29.bam 
+bwa mem -t 2 ref_db ~/GA_project/data/RNA/RNA_trimmed/ERR2036630_P1.trim.fastq.gz ~/GA_project/data/RNA/RNA_trimmed/ERR2036630_P2.trim.fastq.gz | samtools sort -o 30.bam 
+bwa mem -t 2 ref_db ~/GA_project/data/RNA/RNA_trimmed/ERR2036631_P1.trim.fastq.gz ~/GA_project/data/RNA/RNA_trimmed/ERR2036631_P2.trim.fastq.gz | samtools sort -o 31.bam 
+bwa mem -t 2 ref_db ~/GA_project/data/RNA/RNA_trimmed/ERR2036632_P1.trim.fastq.gz ~/GA_project/data/RNA/RNA_trimmed/ERR2036632_P2.trim.fastq.gz | samtools sort -o 32.bam 
+bwa mem -t 2 ref_db ~/GA_project/data/RNA/RNA_trimmed/ERR2036633_P1.trim.fastq.gz ~/GA_project/data/RNA/RNA_trimmed/ERR2036633_P2.trim.fastq.gz | samtools sort -o 33.bam`
+
+As it was mentioned in the _Daily log_, this solution is not very reasonable, since it implies many lines of repetitive code that could lead to typos being committed and not noticed. However, the code was revised to be correct, so it could be used despite not being an elegant solution. After the BAM files were generated, some files with relevant stats were created with `samtools stats` to respond to some of the questions from the lab manual:
+
+`for list in 29 30 31 32 33
+do
+samtools stats ../${list}.bam > ${list}.stats
+done   `
+
+## 5.2. Counting
+
+Once 
+
+# 6. Differential expression analysis
+
+# 7. Conclusions
