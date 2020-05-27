@@ -2,12 +2,12 @@ This project is based on paper 3 for the course Genome Analysis. The aim of this
 
 More information can be found in the _Project plan_ page.
 
-# Current state of the project
+# Index of analysis discussion
 
-* Creation of project plan and daily log
-* Genome assembly (with Canu)
-* Quality control of RNA reads (with FastQC)
-* Evaluation of genome assembly (with Quast)
-* Genome annotation (with Prokka)
-* Comparison of genome annotation with eggNOG-mapper [IN PROGRESS]
-* Synteny study with _L. ferrooxidans_ and _L. rubarum_ [IN PROGRESS]
+[1. Genome assembly (and evaluation)](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#1-genome-assembly)
+[2. Genome annotation](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#2-genome-annotation)
+[3. Synteny/homology comparison](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#3-syntenyhomology-comparison)
+[4. RNA reads preprocessing](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#4-rna-reads-preprocessing)
+[5. Mapping and counting](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#5-mapping-and-counting)
+[6. Differential expression analysis](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#6-differential-expression-analysis)
+[7. Conclusions](https://github.com/carmen-ab/GA_project/wiki/Discussion-of-analyses#7-conclusions)
