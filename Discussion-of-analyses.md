@@ -84,9 +84,18 @@ Before mapping the RNA reads to the genome, it is of crucial importance to make 
 `fastqc -o ~/GA_project/analyses/02_trimming/fastqc -t 2 ~/GA_project/data/RNA/RNA_raw_data/* ~/GA_project/data/RNA/RNA_trimmed/*`
 
 However, it was an issue that the output produced by this contained too many files, making it close to unmanageable. For each sample, more than four different files were generated. For this reason, several unsuccessful attempts to run FastQC in a manner that would produce one single file were executed. Finally, a solution was found in using MultiQC, a tool that combines multiple FastQC files and generates an unique report. In this case, both untrimmed and trimmed files were kept together. The following plots were obtained:
+
 ![](https://github.com/carmen-ab/GA_project/blob/master/analyses/02_trimming/01_fastqc/multiqc/fastqc_per_base_sequence_quality_plot.png)
+
+In this plot, it is seen that some of the reads do not fulfill the minimum quality requirements. All of said reads are those who are not trimmed. Therefore, it seems clear that trimming the reads provides with an increment in RNA data quality which is fundamental to map these reads back to the genome.
+
 ![](https://github.com/carmen-ab/GA_project/blob/master/analyses/02_trimming/01_fastqc/multiqc/fastqc_per_sequence_gc_content_plot.png)
+
+GC content is probably the weakest point of the reads. Non-trimmed reads gave plots that did not follow a normal distribution anymore, which could not be accepted. However, even properly trimmed reads gave somewhat questionable GC content plots. It is possible that further analyses are compromised because of this issue.
+
 ![](https://github.com/carmen-ab/GA_project/blob/master/analyses/02_trimming/01_fastqc/multiqc/fastqc_adapter_content_plot.png)
+
+There is a lot of adapter content observed here, entering the not-aceptable range. As it ocurred with the overall data quality plot, in this case those outliers are produced by non-trimmed reads. All of the trimmed reads fell within the good quality threshold.
 
 ## 4.2. Trimming
 
@@ -97,3 +106,19 @@ In order to save some time and be able to perform the next steps, it was chosen 
 -baseout ~/GA_project/analyses/02_trimming/04_trimmomatic/29.fastq.gz \
 ILLUMINACLIP:$TRIMMOMATIC_HOME/adapters/TruSeq3-PE.fa:2:30:10 \
 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36 \`
+
+* `-threads` indicates that the number of threads used is 2.
+* `-phred33`is an indicator of the Illumina score used in the files we are inputting.
+* `-basein` contains the path to input files.
+* `-baseout` contains the path to output files.
+* Next parameters are all obtained from the paper.
+
+Since only one file was trimmed, its Slurm report output will be given here:
+
+`Input Read Pairs: 24278349
+Both Surviving: 21473147 (88.45%)
+Forward Only Surviving: 2662184 (10.97%)
+Reverse Only Surviving: 91266 (0.38%)
+Dropped: 51752 (0.21%)`
+
+Therefore, this shows that majority of the reads had enough quality. Ideally, this would have been done for all samples and more FastQC analyses would have been performed to compare both against the raw data and the author's trimmed files. However, using Trimmomatic was still a relevant exercise.
