@@ -146,9 +146,22 @@ do
 samtools stats ../${list}.bam > ${list}.stats
 done   `
 
+This code was a way better solution than the previous BWA batch job, since it included a for loop to avoid unnecessary repetitions.
+
 ## 5.2. Counting
 
-Once 
+Once the mapping was complete, it was time to perform the counting steps. For this step, the software of choice was HTSeq. The batch job that was executed was very similar in nature to the last samtools code. The explanation for the different flags used can be found below, as usual.
+
+`for i in {29..33};
+do htseq-count -f bam -r pos -t CDS -i ID -s no "${i}.bam" annotation.gff > "${i}.txt";
+done;`
+
+* `-f bam` indicates that the input files are given in BAM format, not sam.
+* `-r pos` states that entries have been sorted by position.
+* `-t CDS` uses the flag for CDS from annotation.gff (prokka_.gff in Prokka's output folder, but with no nucleotide sequences) to indicate genes.
+* `-i ID` specifies that ID flags are used in annotation.gff.
+
+After this step was run, a .txt file from each sample was generated. It contained a table inside with two columns: one with the IDs of all genes and another one with the counts of the reads mapped for each gene in that sample. At the very end of this file, some relevant information on statistics (such as not aligned sequences, not mapped reads...) can be found.
 
 # 6. Differential expression analysis
 
